@@ -1,0 +1,26 @@
+# Environment variables / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+*.egg-info/
+
+# OCR/model cache
+.EasyOCR/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Output files (keep folder structure, not generated content)
+outputs/*.png
+outputs/*.json
+outputs/*.csv
+!outputs/.gitkeep
+
+.idea/
